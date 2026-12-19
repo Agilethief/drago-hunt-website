@@ -1,4 +1,4 @@
-# The Drago Hunt
+# The Dragon Hunt
 
 A player-facing Pathfinder 2e one-shot website built with Astro and deployed through GitHub Pages.
 
