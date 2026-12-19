@@ -1,0 +1,59 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'A Pathfinder 2e one-shot adventure' } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const nav = [
+  ['Home', ''],
+  ['The Party', 'party'],
+  ['The Hunt', 'lore'],
+  ['Rules', 'rules'],
+  ['Session', 'session'],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#17170f" />
+    <meta name="description" content={description} />
+    <title>{title} · The Drago Hunt</title>
+  </head>
+  <body id="top">
+    <div class="page-shell">
+      <header class="masthead">
+        <a class="brand" href={`${base}`} aria-label="The Drago Hunt home">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span>
+            <small>Pathfinder 2e</small>
+            <strong>The Drago Hunt</strong>
+          </span>
+        </a>
+        <nav aria-label="Main navigation">
+          {nav.map(([label, slug]) => (
+            <a href={`${base}${slug ? `${slug}/` : ''}`}>{label}</a>
+          ))}
+        </nav>
+      </header>
+
+      <slot />
+
+      <footer>
+        <div>
+          <strong>The Drago Hunt</strong>
+          <span>Pathfinder 2e · One-shot adventure</span>
+        </div>
+        <a href="#top">Return to top ↑</a>
+      </footer>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+</style>

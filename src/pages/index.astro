@@ -1,16 +1,45 @@
 ---
+import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<SiteLayout title="Player Hub">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Player briefing · 1st level</span>
+      <h1>The Drago Hunt</h1>
+      <p>Tracks wind through the northern reach. A village waits. A shadow circles overhead. Prepare your character and gather for the hunt.</p>
+      <div class="action-row">
+        <a class="button" href="party/">View the party</a>
+        <a class="button" href="rules/">Read the player rules</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="section-heading"><h2>Expedition Brief</h2></div>
+    <div class="grid">
+      <article class="card">
+        <span class="number">01 · Characters</span>
+        <h3>Build Your Hero</h3>
+        <p>Confirm your character level, ancestry, and class. The party is assembling before the trail goes cold.</p>
+        <a href="party/">Open party roster →</a>
+      </article>
+      <article class="card">
+        <span class="number">02 · Setting</span>
+        <h3>Know the North Reach</h3>
+        <p>Review the few details shared with the company before setting out beyond the village palisade.</p>
+        <a href="lore/">Enter the lore →</a>
+      </article>
+      <article class="card">
+        <span class="number">03 · Session</span>
+        <h3>Prepare for Play</h3>
+        <p>Find the date, time, table logistics, and the most important rules for this one-shot.</p>
+        <a href="session/">Session details →</a>
+      </article>
+    </div>
+
+    <aside class="notice">
+      <strong>Players:</strong> this site contains only information that is safe to share. The Game Master keeps hidden threats, map spoilers, and encounter notes elsewhere.
+    </aside>
+  </main>
+</SiteLayout>

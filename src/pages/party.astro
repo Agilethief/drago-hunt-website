@@ -1,0 +1,26 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const placeholderParty = [
+  ['Character One', 'Ancestry · Class · Level 1'],
+  ['Character Two', 'Ancestry · Class · Level 1'],
+  ['Character Three', 'Ancestry · Class · Level 1'],
+  ['Character Four', 'Ancestry · Class · Level 1'],
+];
+---
+
+<SiteLayout title="The Party">
+  <article class="content-page">
+    <header class="page-title"><span class="eyebrow">Adventuring Company</span><h1>The Party</h1></header>
+    <main class="prose">
+      <p>Four heroes set their course for the northern reach. Final character details can be added here before play begins.</p>
+      <div class="party-grid">
+        {placeholderParty.map(([name, details]) => (
+          <section class="card party-card">
+            <div class="portrait" aria-hidden="true"></div>
+            <div><h3>{name}</h3><p>{details}</p></div>
+          </section>
+        ))}
+      </div>
+    </main>
+  </article>
+</SiteLayout>
