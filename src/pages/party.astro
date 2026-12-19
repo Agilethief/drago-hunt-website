@@ -1,10 +1,10 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 const hunters = [
-  { name: 'Hunter One', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
-  { name: 'Hunter Two', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
-  { name: 'Hunter Three', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
-  { name: 'Hunter Four', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter One', role: 'Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Two', role: 'Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Three', role: 'Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Four', role: 'Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
 ];
 ---
 
@@ -12,7 +12,7 @@ const hunters = [
   <article class="content-page">
     <header class="page-title"><span class="eyebrow">The Adventuring Company</span><h1>Dragon Hunters</h1></header>
     <main class="prose">
-      <p>The company travels together into Winter's Gate. Each hunter brings a distinct skill, a personal history, and a reason to face the rime dragon.</p>
+      <p>The hunters who have volunteered for this expedition each bring unique skills and motivations to the northern hunt.</p>
       <div class="hunter-list">
         {hunters.map((hunter, index) => (
           <section class="hunter-card">
