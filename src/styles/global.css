@@ -158,7 +158,7 @@ main { padding: 38px 34px 50px; }
 .hunter-art span { position: absolute; right: 10px; bottom: 8px; color: #aaa886; font-family: Cinzel, Georgia, serif; }
 .hunter-copy { padding: 26px 28px; }
 .hunter-copy h2 { margin: 7px 0 8px; }
-.dragon-art { display: block; width: 100%; max-height: 520px; margin: 24px 0; border: 1px solid #686744; object-fit: cover; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+.dragon-art { display: block; width: 100%; height: 520px; margin: 24px 0; border: 1px solid #686744; object-fit: cover; object-position: center top; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
 .stat-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 24px 0; border: 1px solid #454530; background: #454530; }
 .stat-summary div { min-height: 82px; padding: 14px; background: #1b1b12; }
 .stat-summary span, .stat-summary strong { display: block; }
@@ -183,5 +183,6 @@ footer strong { color: #aaa98b; font-family: Cinzel, Georgia, serif; }
   main { padding-inline: 18px; }
   .grid, .party-grid, .overview-grid, .stat-summary { grid-template-columns: 1fr; }
   .hunter-card { grid-template-columns: 112px 1fr; }
+  .dragon-art { height: 360px; }
   footer { padding-inline: 18px; }
 }
