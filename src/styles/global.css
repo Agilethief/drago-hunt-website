@@ -147,6 +147,27 @@ main { padding: 38px 34px 50px; }
 .party-card { display: grid; grid-template-columns: 74px 1fr; gap: 16px; }
 .portrait { height: 74px; border: 1px solid #686744; background: radial-gradient(circle at 50% 35%, #a59e69 0 8%, #55543b 9% 20%, #292919 21%); }
 
+.overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-bottom: 34px; border: 1px solid #454530; background: #454530; }
+.overview-grid article { min-height: 150px; padding: 22px; background: #1b1b12; }
+.overview-grid .number { display: block; margin-bottom: 9px; }
+.overview-grid p { margin: 0; color: #c2bea2; line-height: 1.45; }
+.hunter-list { display: grid; gap: 18px; }
+.hunter-card { display: grid; grid-template-columns: 180px 1fr; min-height: 210px; border: 1px solid #454530; background: linear-gradient(135deg, #242419, #17170f); }
+.hunter-art { position: relative; display: grid; place-items: center; border-right: 1px solid #454530; background: radial-gradient(circle at 50% 38%, rgba(199,169,91,.38), transparent 18%), linear-gradient(150deg, #55543b, #252518 55%, #11110d); }
+.hunter-art::before { content: ''; width: 76px; height: 112px; border: 1px solid #77744e; border-radius: 50% 50% 42% 42%; background: linear-gradient(150deg, rgba(220,208,152,.16), transparent 55%), #303023; box-shadow: 0 12px 20px rgba(0,0,0,.45); }
+.hunter-art span { position: absolute; right: 10px; bottom: 8px; color: #aaa886; font-family: Cinzel, Georgia, serif; }
+.hunter-copy { padding: 26px 28px; }
+.hunter-copy h2 { margin: 7px 0 8px; }
+.stat-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 24px 0; border: 1px solid #454530; background: #454530; }
+.stat-summary div { min-height: 82px; padding: 14px; background: #1b1b12; }
+.stat-summary span, .stat-summary strong { display: block; }
+.stat-summary span { color: #92906f; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+.stat-summary strong { margin-top: 6px; color: #eee2b0; font-family: Cinzel, Georgia, serif; }
+.faq-list { display: grid; gap: 8px; }
+.faq-list details { border: 1px solid #454530; background: #1b1b12; }
+.faq-list summary { cursor: pointer; padding: 14px 18px; color: #eee2b0; font-family: Cinzel, Georgia, serif; }
+.faq-list details p { margin: 0; padding: 0 18px 16px; }
+
 footer { display: flex; justify-content: space-between; align-items: center; padding: 24px 34px; border-top: 1px solid #3a3a28; background: #0d0d09; color: #77775e; font-size: 15px; }
 footer strong, footer span { display: block; }
 footer strong { color: #aaa98b; font-family: Cinzel, Georgia, serif; }
@@ -159,6 +180,7 @@ footer strong { color: #aaa98b; font-family: Cinzel, Georgia, serif; }
   .hero-copy { padding: 55px 24px 38px; }
   .hero::before { width: 250px; height: 250px; right: -70px; }
   main { padding-inline: 18px; }
-  .grid, .party-grid { grid-template-columns: 1fr; }
+  .grid, .party-grid, .overview-grid, .stat-summary { grid-template-columns: 1fr; }
+  .hunter-card { grid-template-columns: 112px 1fr; }
   footer { padding-inline: 18px; }
 }

@@ -1,0 +1,28 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const questions = [
+  ['Is this dragon a known species?', 'Yes. It is identified as an adult rime dragon, a cold-adapted species of huge primal dragon.'],
+  ['Where does the hunt begin?', 'Winter’s Gate, a frontier settlement in the northern reaches of the White March.'],
+  ['How long will the session take?', 'The adventure is planned for approximately 2–3 hours.'],
+  ['How dangerous is the dragon?', 'Very dangerous. The party is expected to prepare, scout, use terrain, and manage resources.'],
+];
+---
+
+<SiteLayout title="Questions">
+  <article class="content-page">
+    <header class="page-title"><span class="eyebrow">Player Reference</span><h1>Questions</h1></header>
+    <main class="prose">
+      <p>Questions with established answers are recorded here during preparation. Player guesses and GM secrets should not be added until confirmed.</p>
+      <div class="faq-list">
+        {questions.map(([question, answer], index) => (
+          <details open={index === 0}>
+            <summary>{question}</summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+      </div>
+      <h2>Add a Question</h2>
+      <p>Ask the GM before or during play. Once answered, the GM can record a safe player-facing answer here.</p>
+    </main>
+  </article>
+</SiteLayout>

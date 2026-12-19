@@ -1,23 +1,27 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
-const placeholderParty = [
-  ['Character One', 'Ancestry · Class · Level 1'],
-  ['Character Two', 'Ancestry · Class · Level 1'],
-  ['Character Three', 'Ancestry · Class · Level 1'],
-  ['Character Four', 'Ancestry · Class · Level 1'],
+const hunters = [
+  { name: 'Hunter One', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Two', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Three', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
+  { name: 'Hunter Four', role: 'Ancestry · Class · Level', backstory: 'Character key art, personality, goals, and the reason they volunteered for the northern hunt will appear here.' },
 ];
 ---
 
-<SiteLayout title="The Party">
+<SiteLayout title="Dragon Hunters">
   <article class="content-page">
-    <header class="page-title"><span class="eyebrow">Adventuring Company</span><h1>The Party</h1></header>
+    <header class="page-title"><span class="eyebrow">The Adventuring Company</span><h1>Dragon Hunters</h1></header>
     <main class="prose">
-      <p>Four heroes set their course for the northern reach. Final character details can be added here before play begins.</p>
-      <div class="party-grid">
-        {placeholderParty.map(([name, details]) => (
-          <section class="card party-card">
-            <div class="portrait" aria-hidden="true"></div>
-            <div><h3>{name}</h3><p>{details}</p></div>
+      <p>The company travels together into Winter's Gate. Each hunter brings a distinct skill, a personal history, and a reason to face the rime dragon.</p>
+      <div class="hunter-list">
+        {hunters.map((hunter, index) => (
+          <section class="hunter-card">
+            <div class="hunter-art" aria-label="Character key art placeholder"><span>{String(index + 1).padStart(2, '0')}</span></div>
+            <div class="hunter-copy">
+              <span class="number">{hunter.role}</span>
+              <h2>{hunter.name}</h2>
+              <p>{hunter.backstory}</p>
+            </div>
           </section>
         ))}
       </div>
